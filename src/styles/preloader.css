@@ -1,0 +1,12 @@
+/* preloader */
+html.is-preloading,html.is-preloading body{overflow:hidden}
+.pre{position:fixed;z-index:100;inset:0;display:grid;place-items:center;padding:var(--m);background:var(--c-tomato);color:var(--c-cream);will-change:transform,opacity}
+.pre-center{display:grid;justify-items:center;text-align:center;gap:clamp(.875rem,2vw,1.375rem)}
+.pre-logo{width:clamp(2.25rem,3.6vw,3rem);height:clamp(2.25rem,3.6vw,3rem);animation:pre-spin 2.4s linear infinite}
+.pre-logo svg{width:100%;height:100%}
+@keyframes pre-spin{to{transform:rotate(360deg)}}
+.pre-brand{font:800 clamp(3rem,9.5vw,7.5rem)/.82 var(--font-display);font-stretch:75%;letter-spacing:-.005em;text-transform:uppercase;color:var(--c-cream);user-select:none}
+.pre-bar{width:min(18rem,64vw);height:2px;background:color-mix(in srgb,var(--c-cream) 28%,transparent);border-radius:999px;overflow:hidden}
+.pre-fill{width:100%;height:100%;background:var(--c-cream);transform:scaleX(0);transform-origin:0 50%;will-change:transform}
+.pre-count{font:800 clamp(2.5rem,5.5vw,4.5rem)/.9 var(--font-display);font-stretch:75%;color:var(--c-cream);letter-spacing:-.01em}
+.pre-tag{position:absolute;left:var(--m);bottom:var(--m);color:var(--c-cream)}
